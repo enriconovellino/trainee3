@@ -24,8 +24,8 @@
         <td>{{ carro.ano }}</td>
         <td>R$ {{ carro.preco }}</td>
         <td class="text-center">
-          <button class="btn btn-sm btn-outline-primary me-2" [routerLink]="['/editar-carro', carro.id]">✏️ Editar</button>
-          <button class="btn btn-sm btn-outline-danger" (click)="deletarCarro(carro)">🗑️ Apagar</button>
+          <button class="btn btn-sm btn-outline-primary me-2" [routerLink]="['/editar-carro', carro.id]"> Editar </button>
+          <button class="btn btn-sm btn-outline-danger" (click)="deletarCarro(carro)"> Apagar </button>
         </td>
       </tr>
     </tbody>

@@ -7,7 +7,6 @@ import { Repository } from 'typeorm';
 
 @Injectable()
 export class CarroService {
-  // Contrutor que injeta as dependências 
   constructor(
     @InjectRepository(Carro)
     private carrosRepositorio: Repository<Carro>,
